@@ -1,0 +1,43 @@
+{
+  "name": "copperdispatch-mcp",
+  "version": "1.0.0",
+  "description": "Official zero-dependency stdio-to-Streamable-HTTP MCP bridge and registry manifests for CopperDispatch HVAC and plumbing dispatch sandbox tools.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Luli Labs Limited <hello@copperdispatch.com>",
+  "homepage": "https://copperdispatch.com/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StoicEnso/copperdispatch-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/StoicEnso/copperdispatch-mcp/issues"
+  },
+  "bin": {
+    "copperdispatch-mcp": "./bin/copperdispatch-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "glama.json",
+    "lhm.plugin.json",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "copperdispatch",
+    "hvac",
+    "plumbing",
+    "dispatch",
+    "emergency-triage",
+    "servicetitan",
+    "housecall-pro",
+    "jobber"
+  ]
+}

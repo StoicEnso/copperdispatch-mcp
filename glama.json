@@ -1,0 +1,10 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/connector.json",
+  "maintainers": [
+    "StoicEnso"
+  ],
+  "name": "copperdispatch-mcp",
+  "url": "https://copperdispatch.com/mcp",
+  "docs": "https://copperdispatch.com/docs/mcp",
+  "repository": "https://github.com/StoicEnso/copperdispatch-mcp"
+}
