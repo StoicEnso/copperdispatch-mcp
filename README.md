@@ -1,5 +1,7 @@
 # CopperDispatch MCP Server (`copperdispatch-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stoicenso-copperdispatch-mcp-7aeddf6a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stoicenso-copperdispatch-mcp-7aeddf6a)
+
 Official Model Context Protocol (MCP) registry manifests and zero-dependency Node.js stdio bridge for **[CopperDispatch](https://copperdispatch.com)**, the managed 24/7 bilingual English and Spanish AI answering and dispatch service built for residential HVAC and plumbing contractors (ServiceTitan, Housecall Pro, and Jobber).
 
 - **Remote Streamable HTTP Endpoint:** `https://copperdispatch.com/mcp`
