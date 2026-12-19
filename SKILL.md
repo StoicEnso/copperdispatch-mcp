@@ -41,7 +41,7 @@ Simulate the 2-Column 2 AM Emergency Triage Rulebook for an inbound residential 
 - `gas_or_co_alarm` (boolean, optional): Set `true` if the caller reports a gas odor, hissing gas line, or active carbon monoxide alarm (forces `life_safety_911` hard override).
 
 ### 2. `copperdispatch_missed_call_roi`
-Estimate conservative weekly and monthly missed-call gross opportunity for a residential HVAC or plumbing shop, match the right flat-minute plan, and compute break-even job count plus Founding-5 `$0` setup terms.
+Estimate conservative weekly and monthly missed-call gross opportunity for a residential HVAC or plumbing shop, match the right flat-minute plan, and compute break-even job count plus `$0` setup 14-day free trial terms.
 
 - `weekly_missed_calls` (number, required, `0` to `500`): Estimated missed homeowner calls per week.
 - `avg_job_ticket_usd` (number, optional, `50` to `25000`): Average gross job ticket in USD (defaults to `450`).
@@ -70,14 +70,15 @@ Return a customizable 2-Column 2 AM Emergency Triage Rulebook separating Column 
 ## Available Resources (2 Read-Only Resources)
 
 - `copperdispatch://rulebook/2am-triage` (`text/markdown`): Complete 2-Column 2 AM Emergency Triage Rulebook and 2 AM Tech Shield Guarantee.
-- `copperdispatch://pricing/flat-tiers` (`application/json`): Canonical USD pricing catalog, handled-call volume math, `$0.15/min` overage policy, Founding-5 `$0` setup terms, and three-layer contractor guarantees.
+- `copperdispatch://pricing/flat-tiers` (`application/json`): Canonical USD pricing catalog, handled-call volume math, `$0.15/min` overage cap, `$195/mo` Founding lock-in (50% off `$395/mo`), 14-day free trial (`$0` today, `$0` setup), and contractor guarantees.
 
 ## Live Pricing & Contractor Links
 
-- **After-Hours Dispatch:** `$395/mo` for `750` flat mins (~220 to 250 calls, `52.7c/min`).
-- **24/7 AI Front Desk:** `$745/mo` for `1,500` flat mins (~450 to 500 calls, `49.7c/min`).
-- **Full Capture & Ad-Leak Rescue:** `$1,495/mo` for `3,000` flat mins (~900 to 1,000 calls, `49.8c/min`) + client-owned 390px mobile Google Ads landing page + local trade exclusivity.
-- **Universal Terms:** `$0.15/min` hard overage cap, bilingual English and Spanish included at `$0` extra, `$495` setup waived to `$0` for Founding-5 shops, billing starts Day 8 after live ServiceTitan, Housecall Pro, or Jobber verification, 30-day month-to-month, `$0` exit fee.
+- **After-Hours Dispatch:** `$395/mo` active (`$195/mo` Founding lock-in for life, 50% off) for `750` flat mins (~220 to 250 calls).
+- **24/7 AI Front Desk:** `$745/mo` active (`$447/mo` Founding lock-in for life, 40% off) for `1,500` flat mins (~450 to 500 calls).
+- **Full Capture & Ad-Leak Rescue:** `$1,495/mo` active (`$897/mo` Founding lock-in for life, 40% off) for `3,000` flat mins (~900 to 1,000 calls) + client-owned 390px mobile Google Ads landing page + local trade exclusivity.
+- **Universal Terms:** 14-day free trial (`$0` today, billing begins Day 15), `$0` setup, live on your existing phone number in 2 days, `$0.15/min` hard overage cap, bilingual English and Spanish included at `$0` extra, 30-day 100% money-back guarantee, Month-2-Free 2 AM Tech Shield guarantee, 30-day month-to-month, `$0` exit fee.
+- **Live US Dial-In Demo:** `+1 (380) 324-8499` (zero signup)
 - **Interactive Live Demo:** https://copperdispatch.com/#demo
 - **Pricing & Flat Minutes Guide:** https://copperdispatch.com/how-minutes-work
 - **Printable 2 AM Triage Rulebook:** https://copperdispatch.com/rulebook

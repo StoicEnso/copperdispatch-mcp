@@ -35,7 +35,7 @@
     {
       "uri": "copperdispatch://pricing/flat-tiers",
       "name": "CopperDispatch Flat-Rate Pricing Tiers",
-      "description": "Canonical USD flat-minute pricing tiers, handled-call volume math, $0.15/min overage cap, Founding-5 $0 setup offer, and three-layer contractor guarantees.",
+      "description": "Canonical USD flat-minute pricing tiers ($395/$745/$1,495 active; $195/$447/$897 Founding lock-in for life), $0.15/min overage cap, 14-day free trial ($0 today, $0 setup, live in 2 days), live US dial-in +1 (380) 324-8499, and contractor guarantees.",
       "mimeType": "application/json"
     }
   ],
@@ -85,7 +85,7 @@
     {
       "name": "copperdispatch_missed_call_roi",
       "title": "Missed-Call ROI Calculator",
-      "description": "Estimate conservative weekly and monthly missed-call gross opportunity for a residential HVAC or plumbing shop, match the appropriate CopperDispatch flat-minute plan, and calculate break-even job count plus Founding-5 $0 setup terms.",
+      "description": "Estimate conservative weekly and monthly missed-call gross opportunity for a residential HVAC or plumbing shop, match the appropriate CopperDispatch flat-minute plan, and calculate break-even job count plus $0 setup 14-day free trial and $195/mo Founding lock-in terms.",
       "inputSchema": {
         "type": "object",
         "properties": {
